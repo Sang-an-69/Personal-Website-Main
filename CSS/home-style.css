@@ -1,161 +1,152 @@
-body {
-    font-size: 100%;
-    font-family: Arial, Helvetica, sans-serif;
-    background-color: rgb(220, 220, 220);
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&family=Lora:wght@400;600&family=Fredoka:wght@400;600&family=Cormorant+Garamond:wght@600&display=swap');
+
+/* ===== Colour themes: change a page's look here ===== */
+.home     { 
+    --bg:#e6f1f8; 
+    --card:#f8fcff; 
+    --side:#163a5c; 
+    --side-text:#c3ddf0; 
+    --accent:#2f72a8; 
+    --heading:#163a5c; 
+    --text:#24384a; 
+    --line:#c5dced;
+    --body-font:'Nunito', Arial, sans-serif; --head-font:'Nunito', Arial, sans-serif; 
+}
+.about    { 
+    --bg:#fbe4e8;
+    --card:#fffafa;
+    --side:#5c0a1f; --side-text:#ffc9d3;
+    --accent:#c01b45;
+    --heading:#8a0f30; --text:#40212a; --line:#f2c0ca;
+    --body-font:'Lora', Georgia, serif; --head-font:'Lora', Georgia, serif; 
+}
+.projects { 
+    --bg:#ffe566; 
+    --card:#fffdf0; 
+    --side:#2b2400; 
+    --side-text:#ffe566; 
+    --accent:#ffc400; 
+    --heading:#2b2400; 
+    --text:#2b2400; --line:#ffd21f;      
+    --body-font:'Fredoka', Arial, sans-serif; --head-font:'Fredoka', Arial, sans-serif; 
+}
+.contact  { 
+    --bg:#f7eee5; 
+    --card:#fffdfa; 
+    --side:#3b2a20; 
+    --side-text:#f0d9c6; 
+    --accent:#b35a1f; 
+    --heading:#8f4414; --text:#3b2a20; --line:#e6cdb8;
+    --body-font:Arial, Helvetica, sans-serif; --head-font:'Cormorant Garamond', Georgia, serif; 
+        }
+
+/* ===== Shared layout ===== */
+* { box-sizing:border-box; }
+body { 
+    margin:0; font-family:var(--body-font); line-height:1.6; background:var(--bg); color:var(--text); 
+}
+h1, h2, h3 {
+     font-family:var(--head-font); color:var(--heading); line-height:1.2; margin:32px 0 12px; 
+}
+h1 { 
+    font-size:2.5rem; margin-top:0; 
+}
+h2 { 
+    font-size:1.75rem; 
+}
+h3 { 
+    font-size:1.3rem; 
 }
 
-.menubar ul, .toppage ul, ol {
-    list-style-type: none;
-    margin: 0;
-    padding: 0;
-    clear: right;
-    overflow-x: hidden;
+.menubar { 
+    position:fixed; top:0; left:0; bottom:0; width:12rem; padding-top:24px; background:var(--side); overflow-y:auto; z-index:1; 
 }
 
-img .photo {
-    float: left;
-    clear: left;
-    position: absolute;
+.menubar a { 
+    display:block; padding:12px 20px; margin:4px 0 4px 12px; color:var(--side-text); text-decoration:none; text-transform:uppercase; font-size:1.15rem; border-radius:24px 0 0 24px; 
 }
-
-.list ul {
-    list-style-image: url(Assets\Images\StS2_MiniRegent.png);
-    list-style-type: square;
+.menubar a:hover { 
+    background:rgba(255,255,255,.12); 
 }
-
-.list li {
-    display: block;
-    background-color: mediumblue;
-    overflow-x: hidden;
-    width: 450px;
-    margin-bottom: 3px;
-    margin-right: 5em;
-    padding: 5px;
-    border-radius: 8px;
-    color: white;
-
-    transition-property: background-color;
-    transition-duration: 0.3s;
+.menubar .active, .menubar .active:hover { 
+    background:var(--bg); color:var(--heading); font-weight:700; 
 }
-
-.list li:hover {
-    background-color: indigo;
-}
-
-
-.menubar {
-    float: left;
-    height: 100%;
-    width: 12em;
-    position: fixed; 
-    z-index: 1; 
-    top: 0; 
-    left: 0;
-    background-color: #111; 
-    overflow-x: hidden;
-    padding-top: 20px;
-}
-
-.menubar a {
-    padding: 6px 8px 6px 16px;
-    text-decoration: none;
-    font-size: 25px;
-    color: #818181;
-    display: block;
-    text-transform: uppercase;
-}
-
-.menubar a:hover {
-    color: mediumblue;
-}
-
-.menubar .active {
-    background-color: #f1f1f1;
-    border-bottom: 5px solid mediumblue;
-    color: black;
+a:focus-visible {
+     outline:3px solid var(--accent); outline-offset:2px; 
 }
 
 .home_content, .about_content, .projects_content, .contacts_content {
-    display: block;
-    box-sizing: border-box;
-    width: 65%;
-    float: left;
-    margin-left: 12.2em;
-    margin-right: 5em;
-    padding: 0px 10px;
-    background-color: #e3e3e3;
-    border: 1px red dashed;
-    overflow-x: hidden;
+    display:flow-root; max-width:760px; margin:40px 32px 40px calc(12rem + 40px);
+    padding:36px 40px; background:var(--card); border-radius:16px; border:1px solid var(--line); }
+
+/* ===== Home: calm blue ===== */
+.toppage { 
+    display:flex; flex-wrap:wrap; align-items:center; gap:24px; padding:20px; background:var(--bg); border-radius:16px; 
+}
+.toppage .photo { 
+    width:120px; 
+}
+.toppage ul { 
+    list-style:none; margin:0; padding:0; min-width:0; overflow-wrap:anywhere; 
+}
+.home_email { 
+    color:var(--accent); text-decoration:none; 
+}
+.list { 
+    list-style:none; padding:0; 
+}
+.list li { 
+    display:flex; align-items:center; gap:8px; max-width:450px; margin-bottom:8px; padding:8px 16px; border-radius:10px; background:var(--accent); color:#fff; transition:background-color .3s; 
+}
+.list li:hover { 
+    background:var(--heading); 
+}
+.icon { 
+    width:28px; height:28px; 
 }
 
-.home_content .toppage {
-    display: block;
-    box-sizing: border-box;
-    width: 100%;   
-    border: 1px red dashed;
+/* ===== About: warm red ===== */
+.about h2 { 
+    text-align:center; 
+}
+.about article { 
+    display:flow-root; 
+}
+.prof_photo, .fam_photo { 
+    float:left; width:144px; margin:0 24px 8px 0; padding:8px; background:var(--bg); border:2px solid var(--accent); border-radius: 16px 16px 16px 16px; 
+}
+.about article + br + article { 
+    border-top:2px solid var(--line); margin-top:8px; 
 }
 
-.home_content .toppage .photo {
-    float: left;
-    display: block;
-    box-sizing: border-box;
-    margin: 5px;
-    width: 120px;
-   border: 1px red dashed;
+/* ===== Projects: bright yellow ===== */
+.projects .projects_content { 
+    border:3px solid var(--side); box-shadow:10px 10px 0 var(--side); min-height:60vh; 
+}
+.projects h2 { 
+    font-size:3rem; margin-top:0; padding-bottom:16px; border-bottom:14px solid transparent; border-image:repeating-linear-gradient(-45deg,#ffc400 0 14px,#ff8a00 14px 28px) 14; 
+}
+.projects h3 { 
+    display:inline-block; background:var(--accent); padding:6px 18px; border-radius:20px; 
 }
 
-.home_content .toppage ul {
-    float: left;
-    display: block;
-    box-sizing: border-box;
-    width: auto;
-    margin: 5px;
-    border: 1px red dashed;
+/* ===== Contacts: elegant orange ===== */
+.contact .contacts_content { 
+    border-radius:0; border-width:1px 0; border-color:var(--accent); text-align:center; 
+}
+.contact h2 { 
+    font-size:2.4rem; margin-top:0; 
+}
+.contact ul { 
+    list-style:none; padding:0; 
+}
+.contact li { 
+    padding:16px 0; border-bottom:1px solid var(--line); overflow-wrap:anywhere; 
 }
 
-.home_content .toppage ul li {
-    margin: 5px;
+/* ===== Phones ===== */
+@media (max-width:700px) {
+    .menubar { position:static; width:auto; display:flex; flex-wrap:wrap; justify-content:center; padding:8px; }
+    .menubar a { margin:2px; padding:8px 12px; font-size:.95rem; border-radius:20px; }
+    .home_content, .about_content, .projects_content, .contacts_content { margin:16px 14px; padding:24px 20px; }
 }
-
-.home_content .toppage {
-    float: left;
-}
-
-.about_content .prof_photo {
-    clear: left;
-    float: left;
-    width: 25%;
-}
-
-.about_content p, .about_content h3 {
-    clear: right;
-    float: left;
-}
-
-.about_content .fam_photo {
-    clear: left;
-    float: left;
-    width: 35%;
-}
-
-.home_email {
-    text-decoration: none;
-    color: #000;
-}
-
-.icon{
-    box-sizing: border-box;
-    width: 20px;
-    height: 20px;
-    margin-right: 5px;
-}
-
-/*.ref {
-    height: 100%;
-    width: 8em;
-    position: fixed;
-    float: right;
-    right: 0;
-    background-color: #111;
-}*/
-
