@@ -41,15 +41,23 @@
         }
 
 /* ===== Shared layout ===== */
-* { box-sizing:border-box; }
+* { box-sizing:border-box; /*border: 1px red dotted;*/}
 body { 
-    margin:0; font-family:var(--body-font); line-height:1.6; background:var(--bg); color:var(--text); 
+    margin:0; 
+    font-family:var(--body-font); 
+    line-height:1.6; 
+    background:var(--bg); 
+    color:var(--text); 
 }
 h1, h2, h3 {
-     font-family:var(--head-font); color:var(--heading); line-height:1.2; margin:32px 0 12px; 
+     font-family:var(--head-font); 
+     color:var(--heading); 
+     line-height:1.2; 
+     margin:32px 0 12px; 
 }
 h1 { 
-    font-size:2.5rem; margin-top:0; 
+    font-size:2.5rem; 
+    margin-top:0; 
 }
 h2 { 
     font-size:1.75rem; 
@@ -59,44 +67,85 @@ h3 {
 }
 
 .menubar { 
-    position:fixed; top:0; left:0; bottom:0; width:12rem; padding-top:24px; background:var(--side); overflow-y:auto; z-index:1; 
+    position:fixed; 
+    top:0; 
+    left:0; 
+    bottom:0; 
+    width:12rem; 
+    padding-top:24px; 
+    background:var(--side); 
+    overflow-y:auto; 
+    z-index:1; 
 }
 
 .menubar a { 
-    display:block; padding:12px 20px; margin:4px 0 4px 12px; color:var(--side-text); text-decoration:none; text-transform:uppercase; font-size:1.15rem; border-radius:24px 0 0 24px; 
+    display:block; 
+    padding:12px 20px; 
+    margin:4px 0 4px 12px; color:var(--side-text); 
+    text-decoration:none; 
+    text-transform:uppercase; 
+    font-size:1.15rem; 
+    border-radius:24px 0 0 24px; 
 }
 .menubar a:hover { 
     background:rgba(255,255,255,.12); 
 }
 .menubar .active, .menubar .active:hover { 
-    background:var(--bg); color:var(--heading); font-weight:700; 
+    background:var(--bg); 
+    color:var(--heading); 
+    font-weight:700; 
 }
 a:focus-visible {
-     outline:3px solid var(--accent); outline-offset:2px; 
+     outline:3px solid var(--accent); 
+     outline-offset:2px; 
 }
 
 .home_content, .about_content, .projects_content, .contacts_content {
-    display:flow-root; max-width:760px; margin:40px 32px 40px calc(12rem + 40px);
-    padding:36px 40px; background:var(--card); border-radius:16px; border:1px solid var(--line); }
+    display:flow-root; 
+    max-width:760px; 
+    margin:40px 32px 40px calc(12rem + 40px);
+    padding:36px 40px; 
+    background:var(--card); 
+    border-radius:16px; 
+    border:1px solid var(--line); }
 
 /* ===== Home: calm blue ===== */
 .toppage { 
-    display:flex; flex-wrap:wrap; align-items:center; gap:24px; padding:20px; background:var(--bg); border-radius:16px; 
+    display:flex; 
+    flex-wrap:wrap; 
+    align-items:center; 
+    gap:24px; 
+    padding:20px; 
+    background:var(--bg); 
+    border-radius:16px; 
 }
 .toppage .photo { 
     width:120px; 
 }
 .toppage ul { 
-    list-style:none; margin:0; padding:0; min-width:0; overflow-wrap:anywhere; 
+    list-style:none; 
+    margin:0; 
+    padding:0; 
+    min-width:0; 
+    overflow-wrap:anywhere; 
 }
 .home_email { 
-    color:var(--accent); text-decoration:none; 
+    color:var(--accent); 
+    text-decoration:none; 
 }
 .list { 
     list-style:none; padding:0; 
 }
 .list li { 
-    display:flex; align-items:center; gap:8px; max-width:450px; margin-bottom:8px; padding:8px 16px; border-radius:10px; background:var(--accent); color:#fff; transition:background-color .3s; 
+    display:flex;
+     align-items:center; 
+     gap:8px; max-width:450px; 
+     margin-bottom:8px; 
+     padding:8px 16px; 
+     border-radius:10px; 
+     background:var(--accent); 
+     color:#fff; 
+     transition:background-color .3s; 
 }
 .list li:hover { 
     background:var(--heading); 
@@ -113,40 +162,92 @@ a:focus-visible {
     display:flow-root; 
 }
 .prof_photo, .fam_photo { 
-    float:left; width:144px; margin:0 24px 8px 0; padding:8px; background:var(--bg); border:2px solid var(--accent); border-radius: 16px 16px 16px 16px; 
+    float:left; 
+    width:144px; 
+    margin:0 24px 8px 0; 
+    padding:8px; 
+    background:var(--bg); 
+    border:2px solid var(--accent); 
+    border-radius: 16px 16px 16px 16px; 
 }
 .about article + br + article { 
-    border-top:2px solid var(--line); margin-top:8px; 
+    border-top:2px solid var(--line); 
+    margin-top:8px; 
 }
 
 /* ===== Projects: bright yellow ===== */
 .projects .projects_content { 
-    border:3px solid var(--side); box-shadow:10px 10px 0 var(--side); min-height:60vh; 
+    border:3px solid var(--side); 
+    box-shadow:10px 10px 0 var(--side); 
+    min-height:60vh; 
 }
 .projects h2 { 
-    font-size:3rem; margin-top:0; padding-bottom:16px; border-bottom:14px solid transparent; border-image:repeating-linear-gradient(-45deg,#ffc400 0 14px,#ff8a00 14px 28px) 14; 
+    font-size:3rem; 
+    margin-top:0; 
+    padding-bottom:16px; 
+    border-bottom:14px solid transparent; 
+    border-image:repeating-linear-gradient(-45deg,#ffc400 0 14px,#ff8a00 14px 28px) 14; 
 }
 .projects h3 { 
-    display:inline-block; background:var(--accent); padding:6px 18px; border-radius:20px; 
+    display:inline-block; 
+    background:var(--accent); 
+    padding:6px 18px; 
+    border-radius:20px; 
+}
+
+.projects ul, ol {
+    list-style: none;
+}
+
+.projects .videoLink a {
+    text-decoration: none;
+    color: black;
+}
+
+.projects .thumbnail {
+    width: 120px;
+    margin-left: 5px;
 }
 
 /* ===== Contacts: elegant orange ===== */
 .contact .contacts_content { 
-    border-radius:0; border-width:1px 0; border-color:var(--accent); text-align:center; 
+    border-radius:0; 
+    border-width:1px 0; 
+    border-color:var(--accent); 
+    text-align:center; 
 }
 .contact h2 { 
-    font-size:2.4rem; margin-top:0; 
+    font-size:2.4rem; 
+    margin-top:0; 
 }
 .contact ul { 
-    list-style:none; padding:0; 
+    list-style:none; 
+    padding:0; 
 }
 .contact li { 
-    padding:16px 0; border-bottom:1px solid var(--line); overflow-wrap:anywhere; 
+    padding:16px 0; 
+    border-bottom:1px solid var(--line); 
+    overflow-wrap:anywhere; 
 }
 
 /* ===== Phones ===== */
 @media (max-width:700px) {
-    .menubar { position:static; width:auto; display:flex; flex-wrap:wrap; justify-content:center; padding:8px; }
-    .menubar a { margin:2px; padding:8px 12px; font-size:.95rem; border-radius:20px; }
-    .home_content, .about_content, .projects_content, .contacts_content { margin:16px 14px; padding:24px 20px; }
+    .menubar { 
+        position:static; 
+        width:auto; 
+        display:flex; 
+        flex-wrap:wrap; 
+        justify-content:center; 
+        padding:8px; 
+    }
+    .menubar a { 
+        margin:2px; 
+        padding:8px 12px; 
+        font-size:.95rem; 
+        border-radius:20px; 
+    }
+    .home_content, .about_content, .projects_content, .contacts_content { 
+        margin:16px 14px; 
+        padding:24px 20px; 
+    }
 }
