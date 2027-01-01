@@ -8,4 +8,7 @@ Revamped the navigation menu with the help of w3school.
 (https://www.w3schools.com/howto/howto_css_fixed_sidebar.asp)
 
 12/22/2026
-Use Claude AI to make a temporary style idea for the website and it will be change later
+Use Claude AI to stylize the website
+
+1/1/2027
+Finished the adjust a few properties and finish the website
