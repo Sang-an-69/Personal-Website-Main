@@ -102,7 +102,7 @@ a:focus-visible {
 
 .home_content, .about_content, .projects_content, .contacts_content {
     display:flow-root; 
-    max-width:760px; 
+    max-width:80%; 
     margin:40px 32px 40px calc(12rem + 40px);
     padding:36px 40px; 
     background:var(--card); 
@@ -139,7 +139,8 @@ a:focus-visible {
 .list li { 
     display:flex;
      align-items:center; 
-     gap:8px; max-width:450px; 
+     gap:8px; 
+     max-width:90%; 
      margin-bottom:8px; 
      padding:8px 16px; 
      border-radius:10px; 
@@ -160,6 +161,17 @@ a:focus-visible {
 }
 .about article { 
     display:flow-root; 
+}
+.about .container { 
+    float:left;
+    display:block;
+    text-align:justify;
+    clear:both;
+}
+.about p {
+    display:block;
+    max-width: 60%;
+    margin: 0 auto;
 }
 .prof_photo, .fam_photo { 
     float:left; 
@@ -199,14 +211,29 @@ a:focus-visible {
     list-style: none;
 }
 
-.projects .videoLink a {
-    text-decoration: none;
-    color: black;
+.projects .videoLink {
+    width:100%;
+    margin-bottom: 16px;
+    padding: 8px;
 }
 
 .projects .thumbnail {
-    width: 120px;
+    display: block;
+    margin: 0 auto;
+    width: 60%;
     margin-left: 5px;
+}
+
+.projects .videoLink a {
+    text-decoration: none;
+    color: black;
+    text-align:justify;
+}
+
+.projects .videoLink a:hover, .projects .videoLink a:active {
+    color: var(--accent);
+    text-decoration: underline var(--accent);
+    text-align:justify;
 }
 
 /* ===== Contacts: elegant orange ===== */
