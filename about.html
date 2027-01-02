@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>About Page</title>
     <link href="CSS/home-style.css" rel="stylesheet">
+    <script src="JS/theme.js"></script>
 </head>
 
 <body class="about">
@@ -15,38 +16,43 @@
         <a href="about.html" class="active">About</a>
         <a href="projects.html">Projects</a>
         <a href="contact.html">Contacts</a>
+        <button type="button" class="theme-toggle"></button>
     </div>
 
     <div class="about_content">
         <h2>About Me</h2>
-        <article>
-        <img src="Assets/Images/Me.jpg" class="prof_photo" alt="photo">
-        <p class="sideText">I was born and raised in the Philippines. I took a scholarship in Taiwan and currently a in my sophomore years</p>
-        </article>
-        <br>
-        <article>
-        <h3 style="clear:both;">Family</h3>
+        <div class="row">
+            <img src="Assets/Images/Me.jpg" alt="Photo of me">
+            <p>I was born and raised in the Philippines. I took a scholarship in Taiwan and am currently in my sophomore year</p>
+        </div>
+
+        <h3>Family</h3>
         <h4>Mother</h4>
-        <img src="Assets/Images/Mama.jpg" class="fam_photo" alt="family photo">
-        <p class="sideText">My mother is a housewife and food vendor at our local Megadome. During the school year, she also makes Siopao and sells them to nearby schools.</p>
-        </article>
-        <article>
+        <div class="row">
+            <img src="Assets/Images/Mama.jpg" class="pos-mama" alt="My mother">
+            <p>My mother is a housewife and food vendor at our local Megadome. During the school year, she also makes Siopao and sells them to nearby schools.</p>
+        </div>
+
         <h4>Sister</h4>
-        <img src="Assets/Images/Sister.jpg" class="fam_photo" alt="family photo">
-        <p class="sideText">My sister is currently studying in college and is currently interning at photo editing company.</p>
-        </article>
+        <div class="row">
+            <img src="Assets/Images/Sister.jpg" class="pos-sister" alt="My sister">
+            <p>My sister is currently studying in college and is currently interning at a photo editing company.</p>
+        </div>
+
         <h4>Our Doggos</h4>
-        <article>
-        <div class="container">
-        <img src="Assets/Images/Fiona.jpg" class="fam_photo" alt="family photo" id="0">
-        <p>Fiona</p>
+        <div class="row">
+            <div class="dog-photos">
+                <figure>
+                    <img src="Assets/Images/Fiona.jpg" alt="Fiona, one of our dogs">
+                    <figcaption>Fiona</figcaption>
+                </figure>
+                <figure>
+                    <img src="Assets/Images/Maxine.jpg" alt="Maxine, one of our dogs">
+                    <figcaption>Maxine</figcaption>
+                </figure>
+            </div>
+            <p>We also have two dogs named Fiona and Maxine. They are the princesses of our household, spoiled and very bratty.</p>
         </div>
-        <div class="container">
-        <img src="Assets/Images/Maxine.jpg" class="fam_photo" alt="family photo" id="1">
-        <p>Maxine</p>
-        </div>
-        <p class="sideText">We also have two dogs named Fiona and Maxine. They are the princesses of our household, spoiled and very bratty.</p>
-        </article>
     </div>
 </body>
 </html>
