@@ -14,4 +14,4 @@ Use Claude AI to stylize the website
 Finished the adjust a few properties and finish the website
 
 1/2/2027
-Finalizations and polish with the help of Claud AI
+Finalizations, added a dark mode, and polished with the help of Claud AI
